@@ -27,17 +27,17 @@ export default function Footer() {
             <div className="w-full flex lg:flex-row flex-col lg:justify-between gap-10 lg:gap-[auto]">
                 <div className="flex justify-center flex-col gap-5">
                     <div className='header-3 flex flex-col'>
-                        <span className="link-text text-safety-orange">For other stuff</span>
+                        <span className="link-text text-safety-orange">Contact Us</span>
                         <span className="text-bright-snow-white">Contact</span>
                     </div>
                     <div className='flex flex-col link-text text-bright-snow-white'>
-                        <span>Email: <a href='mailTo:info@primeroofing.com'>info@primeroofing.com</a></span>
-                        <span>Tel: <a href='/'>0800 123 4567</a></span>
+                        <span>Email: <a href='mailTo:quotes@primeroofing-essex.co.uk'>quotes@primeroofing-essex.co.uk</a></span>
+                        <span>Tel: <a href='/'>07637 420956</a></span>
                     </div>
                 </div>
                 <div className="flex justify-center flex-col gap-5">
                     <div className='header-3 flex flex-col'>
-                        <span className="link-text text-safety-orange">The Legal Stuff</span>
+                        <span className="link-text text-safety-orange">Quick Links</span>
                         <span className="text-bright-snow-white">Useful Links</span>
                     </div>
                     <div className='flex flex-col link-text text-bright-snow-white'>
@@ -48,7 +48,7 @@ export default function Footer() {
                 </div>
                 <div className="flex justify-center flex-col gap-5">
                     <div className='header-3 flex flex-col'>
-                        <span className="link-text text-safety-orange">The Fun Stuff</span>
+                        <span className="link-text text-safety-orange">Follow Our Work</span>
                         <span className="text-bright-snow-white">Social Media</span>
                     </div>
                     <div className='flex flex-col link-text text-bright-snow-white'>
