@@ -47,10 +47,11 @@ export default function Navbar() {
     return (
         <nav className="w-screen h-20 fixed top-0 left-0 z-10 border-b border-safety-orange bg-bright-snow-white">
             <div className="w-full h-full flex flex-row justify-between relative">
-                <div id="nav-logo-left" className="h-full w-auto px-5 flex items-center">
+                <div id="nav-logo-left" className="h-full w-auto px-5 flex items-center gap-5">
                     <Link href={"/"}>
                         <Image src={Logo} alt="logo home btn" height={42} width={111} loading="eager" />
                     </Link>
+                    <Navbtn link="/">☎ 0800 123 4567</Navbtn>
                 </div>
                 <div id="nav-links-right" className="h-full w-auto hidden lg:flex flex-row items-center gap-15">
                     <Navbtn link="/">Home</Navbtn>
